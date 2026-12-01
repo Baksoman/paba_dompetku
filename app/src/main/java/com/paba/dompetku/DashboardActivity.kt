@@ -18,6 +18,7 @@ class DashboardActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_dashboard)
+        aturPaddingSistem(findViewById(android.R.id.content))
 
         penyimpanan = Penyimpanan(this)
         tvTotalPemasukan = findViewById(R.id.tvTotalPemasukan)
@@ -33,15 +34,7 @@ class DashboardActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnDashboardExpense).setOnClickListener {
             startActivity(Intent(this, ExpenseActivity::class.java))
         }
-        findViewById<Button>(R.id.btnDashboardTransaksi).setOnClickListener {
-            startActivity(Intent(this, TransaksiActivity::class.java))
-        }
-        findViewById<Button>(R.id.btnDashboardSaldo).setOnClickListener {
-            startActivity(Intent(this, SaldoActivity::class.java))
-        }
-        findViewById<Button>(R.id.btnDashboardLaporan).setOnClickListener {
-            startActivity(Intent(this, LaporanActivity::class.java))
-        }
+        pasangNavigasiBawah(R.id.nav_dashboard)
     }
 
     override fun onResume() {

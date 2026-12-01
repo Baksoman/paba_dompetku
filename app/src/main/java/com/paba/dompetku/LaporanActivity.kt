@@ -21,6 +21,8 @@ class LaporanActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_laporan)
+        aturPaddingSistem(findViewById(android.R.id.content))
+        pasangNavigasiBawah(R.id.nav_laporan)
 
         penyimpanan = Penyimpanan(this)
         tvBulanDipilih = findViewById(R.id.tvBulanDipilih)

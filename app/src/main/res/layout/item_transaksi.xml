@@ -2,14 +2,17 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
+    android:layout_marginTop="5dp"
+    android:layout_marginBottom="5dp"
+    android:background="@drawable/bg_card"
     android:orientation="vertical"
-    android:paddingTop="50dp"
-    android:paddingHorizontal="15dp">
+    android:padding="14dp">
 
     <TextView
         android:id="@+id/tvKategoriTransaksi"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:textColor="@color/ink"
         android:textStyle="bold"
         android:textSize="18sp" />
 
@@ -17,17 +20,22 @@
         android:id="@+id/tvJumlahTransaksi"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:textColor="@color/ink"
         android:textSize="16sp" />
 
     <TextView
         android:id="@+id/tvCatatanTransaksi"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:textColor="@color/secondary_text" />
 
     <TextView
         android:id="@+id/tvTanggalTransaksi"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
+        android:layout_height="wrap_content"
+        android:textColor="@color/secondary_text" />
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -37,12 +45,14 @@
 
         <Button
             android:id="@+id/btnUbahTransaksi"
+            style="@style/Widget.PabaDompetku.Button.Text"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Ubah" />
 
         <Button
             android:id="@+id/btnHapusTransaksi"
+            style="@style/Widget.PabaDompetku.Button.Text"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Hapus" />

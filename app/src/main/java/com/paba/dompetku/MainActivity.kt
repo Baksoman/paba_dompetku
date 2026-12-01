@@ -10,7 +10,6 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import java.util.UUID
-import android.content.Intent
 
 class MainActivity : AppCompatActivity() {
 
@@ -21,6 +20,8 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
+        aturPaddingSistem(findViewById(android.R.id.content))
+        findViewById<Button>(R.id.btnKembali).setOnClickListener { finish() }
 
         penyimpanan = Penyimpanan(this)
         daftarKategori.addAll(penyimpanan.ambilKategori())
@@ -43,21 +44,6 @@ class MainActivity : AppCompatActivity() {
             tampilkanDialogKategori()
         }
 
-        findViewById<Button>(R.id.btnBukaIncome).setOnClickListener {
-            startActivity(Intent(this, IncomeActivity::class.java))
-        }
-
-        findViewById<Button>(R.id.btnBukaExpense).setOnClickListener {
-            startActivity(Intent(this, ExpenseActivity::class.java))
-        }
-
-        findViewById<Button>(R.id.btnBukaTransaksi).setOnClickListener {
-            startActivity(Intent(this, TransaksiActivity::class.java))
-        }
-
-        findViewById<Button>(R.id.btnBukaSaldo).setOnClickListener {
-            startActivity(Intent(this, SaldoActivity::class.java))
-        }
     }
 
     private fun tampilkanDialogKategori(kategori: Kategori? = null) {

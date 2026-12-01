@@ -3,6 +3,7 @@ package com.paba.dompetku
 import android.os.Bundle
 import android.text.InputType
 import android.widget.ArrayAdapter
+import android.widget.Button
 import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.Spinner
@@ -25,6 +26,8 @@ class IncomeActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_income)
+        aturPaddingSistem(findViewById(android.R.id.content))
+        findViewById<Button>(R.id.btnKembali).setOnClickListener { finish() }
 
         penyimpanan = Penyimpanan(this)
         daftarKategori.addAll(penyimpanan.ambilKategori())

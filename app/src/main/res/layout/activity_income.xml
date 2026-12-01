@@ -2,20 +2,34 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/page_background"
     android:orientation="vertical"
-    android:gravity="center"
-    android:paddingTop="50dp"
-    android:paddingHorizontal="15dp">
+    android:padding="20dp">
 
-    <TextView
+    <Button
+        android:id="@+id/btnKembali"
+        style="@style/Widget.PabaDompetku.Button.Text"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:padding="0dp"
+        android:text="‹ Kembali"
+        android:textAllCaps="false" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:textColor="@color/ink"
         android:text="Pemasukan"
+        android:gravity="center"
         android:textSize="24sp"
         android:textStyle="bold" />
 
     <Button
         android:id="@+id/btnTambahPemasukan"
+        android:layout_marginBottom="8dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Tambah Pemasukan" />
@@ -24,6 +38,8 @@
         android:id="@+id/rvPemasukan"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1" />
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingTop="8dp" />
 
 </LinearLayout>

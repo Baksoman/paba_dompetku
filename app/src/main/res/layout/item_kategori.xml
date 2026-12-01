@@ -2,25 +2,31 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
+    android:layout_marginTop="4dp"
+    android:layout_marginBottom="4dp"
+    android:background="@drawable/bg_card"
     android:gravity="center_vertical"
     android:orientation="horizontal"
-    android:padding="8dp">
+    android:padding="10dp">
 
     <TextView
         android:id="@+id/tvNamaKategori"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_weight="1"
+        android:textColor="@color/ink"
         android:textSize="18sp" />
 
     <Button
         android:id="@+id/btnUbahKategori"
+        style="@style/Widget.PabaDompetku.Button.Text"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Ubah" />
 
     <Button
         android:id="@+id/btnHapusKategori"
+        style="@style/Widget.PabaDompetku.Button.Text"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Hapus" />

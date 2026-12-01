@@ -29,6 +29,8 @@ class TransaksiActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_transaksi)
+        aturPaddingSistem(findViewById(android.R.id.content))
+        pasangNavigasiBawah(R.id.nav_transaksi)
 
         penyimpanan = Penyimpanan(this)
         semuaTransaksi.addAll(penyimpanan.ambilTransaksi())

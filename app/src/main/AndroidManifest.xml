@@ -35,9 +35,6 @@
             android:name=".TransaksiActivity"
             android:exported="false" />
         <activity
-            android:name=".SaldoActivity"
-            android:exported="false" />
-        <activity
             android:name=".LaporanActivity"
             android:exported="false" />
     </application>

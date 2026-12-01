@@ -2,4 +2,9 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="page_background">#F4F4F5</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="ink">#171719</color>
+    <color name="secondary_text">#737378</color>
+    <color name="outline">#E2E2E5</color>
 </resources>

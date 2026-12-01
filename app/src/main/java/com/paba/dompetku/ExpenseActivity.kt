@@ -26,6 +26,8 @@ class ExpenseActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_expense)
+        aturPaddingSistem(findViewById(android.R.id.content))
+        findViewById<Button>(R.id.btnKembali).setOnClickListener { finish() }
 
         penyimpanan = Penyimpanan(this)
         daftarKategori.addAll(penyimpanan.ambilKategori())
