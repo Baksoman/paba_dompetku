@@ -53,6 +53,14 @@ class IncomeActivity : AppCompatActivity() {
             .setOnClickListener {
                 tampilkanFormPemasukan()
             }
+
+        val idUntukDiubah = intent.getStringExtra("id_transaksi_untuk_diubah")
+        if (idUntukDiubah != null) {
+            val transaksi = daftarPemasukan.find { it.id == idUntukDiubah }
+            if (transaksi != null) {
+                tampilkanFormPemasukan(transaksi)
+            }
+        }
     }
 
     private fun tampilkanFormPemasukan(transaksi: Transaksi? = null) {
@@ -155,6 +163,9 @@ class IncomeActivity : AppCompatActivity() {
                 }
 
                 simpanDanPerbarui()
+                if (intent.hasExtra("id_transaksi_untuk_diubah")) {
+                    finish()
+                }
             }
             .setNegativeButton("Batal", null)
             .show()

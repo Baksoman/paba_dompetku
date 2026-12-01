@@ -54,6 +54,14 @@ class ExpenseActivity : AppCompatActivity() {
             .setOnClickListener {
                 tampilkanFormPengeluaran()
             }
+
+        val idUntukDiubah = intent.getStringExtra("id_transaksi_untuk_diubah")
+        if (idUntukDiubah != null) {
+            val transaksi = daftarPengeluaran.find { it.id == idUntukDiubah }
+            if (transaksi != null) {
+                tampilkanFormPengeluaran(transaksi)
+            }
+        }
     }
 
     private fun tampilkanFormPengeluaran(transaksi: Transaksi? = null) {
@@ -156,6 +164,9 @@ class ExpenseActivity : AppCompatActivity() {
                 }
 
                 simpanDanPerbarui()
+                if (intent.hasExtra("id_transaksi_untuk_diubah")) {
+                    finish()
+                }
             }
             .setNegativeButton("Batal", null)
             .show()

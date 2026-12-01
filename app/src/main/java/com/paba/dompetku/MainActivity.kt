@@ -50,6 +50,10 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnBukaExpense).setOnClickListener {
             startActivity(Intent(this, ExpenseActivity::class.java))
         }
+
+        findViewById<Button>(R.id.btnBukaTransaksi).setOnClickListener {
+            startActivity(Intent(this, TransaksiActivity::class.java))
+        }
     }
 
     private fun tampilkanDialogKategori(kategori: Kategori? = null) {

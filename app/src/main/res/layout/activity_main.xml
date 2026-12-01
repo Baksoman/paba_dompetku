@@ -34,6 +34,12 @@
         android:layout_height="wrap_content"
         android:text="Lihat Pengeluaran" />
 
+    <Button
+        android:id="@+id/btnBukaTransaksi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lihat Semua Transaksi" />
+
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvKategori"
         android:layout_width="match_parent"
