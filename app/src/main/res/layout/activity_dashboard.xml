@@ -92,5 +92,11 @@
             android:layout_height="wrap_content"
             android:text="Detail Saldo" />
 
+        <Button
+            android:id="@+id/btnDashboardLaporan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Laporan Bulanan" />
+
     </LinearLayout>
 </ScrollView>

@@ -39,6 +39,9 @@ class DashboardActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnDashboardSaldo).setOnClickListener {
             startActivity(Intent(this, SaldoActivity::class.java))
         }
+        findViewById<Button>(R.id.btnDashboardLaporan).setOnClickListener {
+            startActivity(Intent(this, LaporanActivity::class.java))
+        }
     }
 
     override fun onResume() {
