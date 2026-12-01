@@ -28,6 +28,12 @@
         android:layout_height="wrap_content"
         android:text="Lihat Pemasukan" />
 
+    <Button
+        android:id="@+id/btnBukaExpense"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lihat Pengeluaran" />
+
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvKategori"
         android:layout_width="match_parent"
